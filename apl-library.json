@@ -1,20 +1,20 @@
 {
-  "name": "iam_actions",
-  "package": "iam-actions",
-  "version": "1.0.0",
-  "title": "مكتبة iam_actions — مكتبة iam_actions للغة APL للغة APL",
-  "description": "مكتبة iam_actions للغة APL. كلمات عربية للغة APL تلف حزمة iam_actions.",
-  "entry": "iam_actions_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "iam-actions"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "iam_actions"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-iam_actions"
+ "name": "iam_actions",
+ "package": "iam-actions",
+ "version": "1.0.0",
+ "title": "مكتبة iam_actions للغة APL",
+ "description": "مكتبة iam_actions للغة APL. كلمات عربية للغة APL تلف حزمة iam_actions.",
+ "entry": "iam_actions_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "iam-actions"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "iam_actions"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-iam_actions"
 }
