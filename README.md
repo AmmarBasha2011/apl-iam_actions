@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة iam_actions للغة APL
 
 مكتبة iam_actions للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `iam_actions`.
